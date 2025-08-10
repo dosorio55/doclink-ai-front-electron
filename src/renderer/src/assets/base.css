@@ -21,10 +21,10 @@
   --ev-button-alt-hover-border: transparent;
   --ev-button-alt-hover-text: var(--ev-c-text-1);
   --ev-button-alt-hover-bg: var(--ev-c-gray-2);
-  
+
   --accent-color: #2563eb;
   --accent-hover-color: #1d4ed8;
-  --text-color: #0f0f0f;
+  --text-color: #f8f8f8;
   --border-color: #e5e7eb;
   --error-color: #dc2626;
 }
